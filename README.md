@@ -15,6 +15,7 @@ Business Data Analytics | AI & Agentic Workflows
 [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/sohailsg)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohail-ahmed-8988b4283/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohailsg8952@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-FF4B4B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1zCFBkj5BbJKZL7S8qSxqxY0Qn9yGv00m/view?usp=sharing)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sohailsg&color=blueviolet&style=for-the-badge)
 
