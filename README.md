@@ -4,9 +4,9 @@
 </p>
 
 # **Sohail Ahmed** <br>
-Aspiring Analyst | Big Data Analytics
+AI & Data Analytics | Agentic Workflows
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Aspiring+Analyst+%7C+Big+Data+Enthusiast;SQL+%7C+Excel+%7C+Power+BI+%7C+Python)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Big+Data+Analytics;Agentic+Workflows+%7C+RAG+%7C+LLMs;Python+%7C+SQL+%7C+Power+BI+%7C+n8n)](https://git.io/typing-svg)
 
 </div>
 
@@ -26,19 +26,19 @@ Aspiring Analyst | Big Data Analytics
 
 ## About Me
 
-I’m an **aspiring analyst** focused on **Big Data Analytics**. I enjoy converting raw data into **decision-ready insights** through **KPI development, reporting, dashboards, and structured analysis** using **SQL, Excel, Power BI, and Python**.
+I’m a **Data & AI professional** with a foundation in **Artificial Intelligence & Machine Learning**. I specialize in converting raw data into **decision-ready insights** and building **automated, multi-agent pipelines**. From predictive modeling and Retrieval-Augmented Generation (RAG) to BI dashboards and big data processing, I enjoy bridging the gap between advanced AI capabilities and practical business strategy.
 
-My goal: **make data useful for decisions** (what’s happening, why it’s happening, and what to do next).
+My goal: **build intelligent, scalable solutions** that answer complex questions (what’s happening, why it’s happening, and how AI can automate the next step).
 
 ### Core Strengths
 <details>
   <summary><b>Click to Expand</b></summary>
 
-- **KPI Development & Reporting** – performance tracking, trend reporting  
-- **SQL Analytics** – joins, aggregations, CTEs, reusable queries  
-- **Excel Analysis** – dashboards, validation, dynamic formulas  
-- **Power BI Dashboards** – clean visuals + stakeholder-ready reporting  
-- **Data Cleaning + EDA** – structured analysis with reproducible workflow  
+- **Machine Learning & AI** – predictive modeling, RAG architectures, and multi-agent LLM orchestration.
+- **Workflow Automation** – designing intelligent agents and automated pipelines using n8n and CrewAI.
+- **Data Engineering & Big Data** – data parsing, processing (PySpark), and managing vector databases (pgvector).
+- **SQL & Advanced Analytics** – joins, aggregations, CTEs, and structured exploratory data analysis.
+- **BI & Dashboards** – delivering stakeholder-ready reporting using Power BI, Tableau, and Excel.
 
 </details>
 
@@ -58,7 +58,7 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
             <img src="https://img.shields.io/badge/Repo-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/>
           </a>
         </p>
-        <p align="left">Recommendation system with a clean pipeline and reproducible steps.</p>
+        <p align="left">Machine learning recommendation engine with a clean data pipeline and reproducible steps.</p>
       </td>
       <!-- MRP Comparison Dashboard -->
       <td width="50%">
@@ -90,7 +90,7 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
             <img src="https://img.shields.io/badge/All_Repos-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repos"/>
           </a>
         </p>
-        <p align="left">Explore my repositories for more analytics, dashboard, and developer projects.</p>
+        <p align="left">Explore my repositories for more ML architectures, data pipelines, and BI projects.</p>
       </td>
     </tr>
   </table>
@@ -102,18 +102,30 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
 
 <div align="center">
 
-### Analytics & BI
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+### AI, Machine Learning & Data Engineering
+<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
+<img src="https://img.shields.io/badge/PySpark-%23E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/CrewAI-%23FF6B6B.svg?style=for-the-badge&logo=robot&logoColor=white" alt="CrewAI"/>
+<img src="https://img.shields.io/badge/Ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 
 <br><br>
 
-### Tools
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+### Analytics & BI
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-%23E97627.svg?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+
+<br><br>
+
+### Tools & Automation
+<img src="https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 
 </div>
 
