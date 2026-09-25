@@ -47,10 +47,10 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
 ---
 
 ## Featured Projects
-
 <div align="center">
   <table border="0">
     <tr>
+      <!-- Game Recommendation System -->
       <td width="50%">
         <h3 align="center">Game Recommendation System</h3>
         <p align="center">
@@ -60,26 +60,29 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
         </p>
         <p align="left">Recommendation system with a clean pipeline and reproducible steps.</p>
       </td>
+      <!-- MRP Comparison Dashboard -->
       <td width="50%">
-        <h3 align="center">SQL Sales Analysis</h3>
+        <h3 align="center">MRP Comparison Dashboard</h3>
         <p align="center">
-          <a href="https://github.com/sohailsg/SQL-Project-Sales-Analysis" target="_blank">
+          <a href="https://github.com/sohailsg/MRP-Comparision" target="_blank">
             <img src="https://img.shields.io/badge/Repo-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/>
           </a>
         </p>
-        <p align="left">KPI-driven SQL analysis for revenue trends, product performance, and reporting tables.</p>
+        <p align="left">Material Requirements Planning (MRP) simulation engine evaluating L4L, LTC, and EOQ sizing tactics.</p>
       </td>
     </tr>
     <tr>
+      <!-- Spendid Expense Tracker -->
       <td width="50%">
-        <h3 align="center">Excel Salary Dashboard</h3>
+        <h3 align="center">Spendid Expense Tracker</h3>
         <p align="center">
-          <a href="https://github.com/sohailsg/Excel_Salary_Dashboard" target="_blank">
+          <a href="https://github.com/sohailsg/Spendid" target="_blank">
             <img src="https://img.shields.io/badge/Repo-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/>
           </a>
         </p>
-        <p align="left">Interactive Excel dashboard comparing salary patterns by role and country.</p>
+        <p align="left">Personal finance and expense tracking application built using Python, Flask, and SQLite.</p>
       </td>
+      <!-- More Projects Link -->
       <td width="50%">
         <h3 align="center">More Projects</h3>
         <p align="center">
@@ -87,7 +90,7 @@ My goal: **make data useful for decisions** (what’s happening, why it’s happ
             <img src="https://img.shields.io/badge/All_Repos-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repos"/>
           </a>
         </p>
-        <p align="left">Explore my repositories for more analytics and dashboard projects.</p>
+        <p align="left">Explore my repositories for more analytics, dashboard, and developer projects.</p>
       </td>
     </tr>
   </table>
