@@ -51,7 +51,7 @@ Instead of stopping at notebooks and slide decks, I build and ship end-to-end sy
 
 ### 💼 Experience
 
-**Product & Tech Intern | Satiro Technology** *(2026 – Present)*
+**Product & Tech Intern | Setidure Technologies** *(2026 – Present)*
 - Building an end-to-end **Learning Management System (LMS) portal**, owning core admin and learner workflows from scoping to deployment.
 - Translating business and user requirements into structured product features focused on clean workflow adoption without manual workarounds.
 
